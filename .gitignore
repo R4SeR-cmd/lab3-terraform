@@ -1,0 +1,12 @@
+*.tfstate
+*.tfstate.backup
+.terraform/
+*.pem
+*.key
+aws_credentials
+aws_config
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
